@@ -69,7 +69,7 @@ sudo apt update && sudo apt install -y ffmpeg
 ## Instalasi
 
 ```bash
-git clone https://github.com/Yamzzdev/Vcall-Bots.git
+git clone https://github.com/Yamzzdev/VcallBots-Telegram
 cd Vcall-Bots
 ```
 
