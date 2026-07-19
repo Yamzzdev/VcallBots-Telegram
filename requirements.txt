@@ -1,0 +1,4 @@
+pyrofork>=2.3.69
+tgcrypto
+py-tgcalls>=2.2.5
+aiohttp
